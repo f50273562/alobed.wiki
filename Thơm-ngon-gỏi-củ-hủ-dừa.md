@@ -1,0 +1,3 @@
+(Báo Quảng Ngãi)- Biết tin chị em tôi chuẩn bị về thăm quê, bà nội gọi điện thoại bảo đã để dành củ hủ dừa để trộn gỏi. Đây là món ăn dân dã, thơm ngon mà gia đình tôi ai cũng thích.  
+Ngày trước, ở xóm tôi, hầu như nhà nào cũng có vườn dừa cao ngút, sai trĩu quả. Dừa nhiều đến nỗi, để trên cây đợi khô rụng nhặt vào nấu chè, nấu xôi, làm kẹo dừa. Duy nhất chỉ có củ hủ dừa là lâu lắm mới có dịp được thưởng thức. Bởi củ hủ dừa là phần lõi non trong ngọn cây, để lấy củ hủ dừa, phải đốn hạ cả cây dừa. Tuy nhiên, vì công sức vun trồng, nên trừ khi cây dừa bị sâu bệnh hoặc bão làm gãy ngã, mọi người ở quê tôi mới đành chặt phá. 
+[https://alobed.com/thom-ngon-goi-cu-hu-dua/](https://alobed.com/thom-ngon-goi-cu-hu-dua/)
