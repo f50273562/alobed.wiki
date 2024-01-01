@@ -1,0 +1,2 @@
+Món nấm kho me có nước sốt đậm đà sánh đặc tròn vị, nấm dai dai mềm mềm ăn cùng đậu hủ mềm mềm béo ngậy chua, mặn, ngọt thơm ngon vô cùng. Món ăn này chắc chắn sẽ giúp bạn ăn cơm ngon hơn bởi hương vị thơm ngon lạ miệng của mình.
+[https://alobed.com/cong-thuc-lam-mon-nam-dui-ga-kho-me/](https://alobed.com/cong-thuc-lam-mon-nam-dui-ga-kho-me/)
