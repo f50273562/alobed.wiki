@@ -1,0 +1,4 @@
+Mà nhất thiết phải là mắm cá cơm, một loại mắm được ủ từ những con cá cơm mới được đánh bắt từ biển lên tươi roi rói, lớp vảy còn óng ánh, mắt cá còn trong, nếu chuyển màu trắng đục thì coi như hỏng.
+Mắm cá cơm là một món ăn đặc trưng của người miền biển quê tôi. Vì được muối ăn sống nên ở quê tôi còn có tên gọi khác là “mắm sống”, cũng có nơi gọi là “mắm cái”.
+Với gia đình tôi cũng vậy, nó là thức ăn chính trên mâm cơm trong những ngày mưa gió bão bùng. Nên như bất cứ một người con miền biển “xứ Nẫu” nào, tôi biết ăn, và nghiền mắm cá cơm từ nhỏ.
+[https://alobed.com/mam-ca-com-lam-tu-loai-ca-giau-dam-an-kem-ca-phao-bua-com-don-gian-ma-hon-ca-mam-cao-co-day/](https://alobed.com/mam-ca-com-lam-tu-loai-ca-giau-dam-an-kem-ca-phao-bua-com-don-gian-ma-hon-ca-mam-cao-co-day/)
