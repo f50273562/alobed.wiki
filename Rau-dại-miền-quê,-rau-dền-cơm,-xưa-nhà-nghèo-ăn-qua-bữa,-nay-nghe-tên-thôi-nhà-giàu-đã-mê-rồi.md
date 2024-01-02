@@ -1,0 +1,4 @@
+Những đám rau dại xanh mướt làm tôi nhớ đến những ngày còn nhỏ, mỗi khi tan học về nhà, tôi thường theo mẹ ra sau vườn hái rau.
+Mùa mưa về mang theo những trận mưa ồ ạt phủ trắng vùng quê nghèo. Cây cối sau mưa gió ngã rạp, xác xơ, nhưng những đám rau dại vẫn cố bám lấy đất để đâm chồi, vươn nhánh.
+Tôi hái rau cùng mẹ, người dặn tôi hãy sống như những cây rau dại, dù sinh ra trong nghèo khó nhưng phải biết vươn lên mạnh mẽ trước sóng gió cuộc đời.
+[https://alobed.com/rau-dai-mien-que-rau-den-com-xua-nha-ngheo-an-qua-bua-nay-nghe-ten-thoi-nha-giau-da-me-roi/](https://alobed.com/rau-dai-mien-que-rau-den-com-xua-nha-ngheo-an-qua-bua-nay-nghe-ten-thoi-nha-giau-da-me-roi/)
