@@ -1,0 +1,2 @@
+Nhắc đến khoai lang, chắc hẳn khoai lang luộc và khoai lang nướng là 2 món ăn xuất hiện đầu tiên trong tâm trí nhiều người. Đây là 2 cách đơn giản và phổ biến nhất để chế biến khoai lang. Tuy nhiên, đó không phải là 2 công thức duy nhất để biến loại củ bổ dưỡng, siêu rẻ này thành món ăn ngon. Trong bài viết này, chúng tôi sẽ gợi ý cho bạn cách làm món khoai lang xào thịt gà vừa ngon vừa lạ, lại hỗ trợ giảm cân cực tốt.
+[https://alobed.com/khoai-lang-xao-thit-ga-vua-la-mieng-lai-ngon-com/](https://alobed.com/khoai-lang-xao-thit-ga-vua-la-mieng-lai-ngon-com/)
