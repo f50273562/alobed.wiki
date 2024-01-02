@@ -1,0 +1,2 @@
+Chân gà là bộ phận trước kia bán rẻ như cho giờ lại đắt như tôm tươi. Không giống như phần đùi hay ức, chân gà không chứa nhiều thịt nhưng trong chân gà có chứa lượng collagen lên đến 80%. 
+[https://alobed.com/bo-phan-toan-xuong-la-xuong-cua-con-ga-lai-giau-collagen-che-thanh-mon-ngon-chi-em-me-man/](https://alobed.com/bo-phan-toan-xuong-la-xuong-cua-con-ga-lai-giau-collagen-che-thanh-mon-ngon-chi-em-me-man/)
